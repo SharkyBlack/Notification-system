@@ -1,0 +1,5 @@
+### Create a test notification
+POST http://localhost:5000/api/notifications/seed
+
+### Get all notifications
+GET http://localhost:5000/api/notifications
